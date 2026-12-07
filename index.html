@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ricardo Palma Contigo - Versión 4</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <a class="skip-link" href="#pantalla1">Saltar al contenido</a>
+    <header class="header">
+        <div class="brand">
+            <h2>RP Contigo</h2>
+            <span>Clínica Ricardo Palma · Experiencia digital de salud</span>
+        </div>
+        <nav class="nav" aria-label="Navegación entre interfaces">
+            <a href="#pantalla1" data-screen="1">1. Madre de familia</a><a href="#pantalla2" data-screen="2">2. Joven profesional</a><a href="#pantalla3" data-screen="3">3. Adulto mayor acompañado</a>
+            <a href="#paleta" data-screen="paleta">Paleta</a>
+        </nav>
+    </header>
+
+    <main class="hero">
+        <div class="hero-content">
+            <h1>Ricardo Palma Contigo</h1>
+            <p>Prototipo funcional de tres interfaces, una por segmento del público objetivo. Usa el menú superior para navegar entre ellas.
+            Las tarjetas marcadas con <span class="ai-tag">IA</span> son <strong>simulaciones</strong> de la funcionalidad de inteligencia artificial.</p>
+        </div>
+    </main>
+
+    <!--Pantalla 1: Madre o padre de familia-->
+    <section class="screen-section" id="pantalla1" data-index="1">
+        <div class="section-title">
+            <h2>Pantalla 1</h2>
+            <p>Segmento del público objetivo: <strong>Madre o padre de familia</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><button class="back-btn" data-action="prev" aria-label="Volver a la pantalla anterior">←</button><div class="app-title"><h2>Mi familia</h2><span>3 perfiles</span></div><div class="app-actions"><button class="icon-btn" data-action="add" aria-label="+">+</button></div></div><div class="avatars"><button class="avatar active" aria-label="Elegir a Mateo"><span>M</span>Mateo</button><button class="avatar" aria-label="Elegir a Sofía"><span>S</span>Sofía</button><button class="avatar" aria-label="Elegir a Yo"><span>Y</span>Yo</button></div><article class="card"><div class="card-head"><h4>Vacunas de Mateo</h4><span class="badge">Pendiente</span></div><p>Próxima: Influenza · 15/12</p><p>Pediatra: Dr. Ríos</p></article><article class="card"><div class="card-head"><h4>Último control</h4></div><p>Pediatría · 10/11 · Sede Surco</p></article><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>Aviso inteligente</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="A Mateo le toca la vacuna de influenza en 8 días. ¿Reservo con su pediatra de siempre?">A Mateo le toca la vacuna de influenza en 8 días. ¿Reservo con su pediatra de siempre?</p><div class="btn-row"><button class="primary-btn small" data-action="reserve">Reservar</button><button class="outline-btn small" data-action="save">Luego</button></div></aside><div class="btn-row"><button class="primary-btn" data-action="reserve">Repetir control con el pediatra</button></div>
+                </div>
+                
+                <nav class="bottom-nav" aria-label="Menú de la app"><button class="active" data-action="info"><span class="dot"></span>Inicio</button><button class="" data-action="info"><span class="dot"></span>Reservar</button><button class="" data-action="info"><span class="dot"></span>Mis citas</button><button class="" data-action="info"><span class="dot"></span>Perfil</button></nav>
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Perfiles de los hijos arriba como pestañas visuales, la información del hijo seleccionado al centro y el botón de acción rápida abajo.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Organización por audiencia (&quot;Mi familia&quot;), etiquetado personalizado (&quot;Vacunas de Mateo&quot;), similitud y región común (cada hijo en su bloque), atajos para usuarios frecuentes.</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>La IA revisa el calendario de vacunas y controles de cada hijo y propone reservar con el médico habitual.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--Pantalla 2: Joven profesional digital-->
+    <section class="screen-section" id="pantalla2" data-index="2">
+        <div class="section-title">
+            <h2>Pantalla 2</h2>
+            <p>Segmento del público objetivo: <strong>Joven profesional digital</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><div class="app-title"><h2>Hola, Diego</h2><span>Para mí</span></div><div class="app-actions"><button class="icon-btn" data-action="alerts" aria-label="Avisos">Avisos</button></div></div><article class="card"><div class="card-head"><h4>Tu próxima cita</h4><span class="badge">Confirmada</span></div><p>Traumatología · Jue 7:30 pm</p><p>Sede Surco · Pagada</p></article><div class="option-grid"><button class="option">Reservar</button><button class="option">Teleconsulta</button><button class="option">Resultados</button><button class="option">Pagos</button></div><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>Ahorra tiempo</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="Hay una teleconsulta de Medicina General disponible en 15 minutos. No tienes que salir de la oficina.">Hay una teleconsulta de Medicina General disponible en 15 minutos. No tienes que salir de la oficina.</p><div class="btn-row"><button class="primary-btn small" data-action="reserve">Tomarla</button><button class="outline-btn small" data-action="save">No, gracias</button></div></aside><div class="btn-row"><button class="accent-btn" data-action="info">Reserva rápida</button></div>
+                </div>
+                
+                <nav class="bottom-nav" aria-label="Menú de la app"><button class="active" data-action="info"><span class="dot"></span>Inicio</button><button class="" data-action="info"><span class="dot"></span>Reservar</button><button class="" data-action="info"><span class="dot"></span>Mis citas</button><button class="" data-action="info"><span class="dot"></span>Perfil</button></nav>
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Saludo y próxima cita arriba, cuatro accesos directos en cuadrícula al centro, la sugerencia de la IA y el botón de reserva rápida.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Principio de elecciones (solo las 4 acciones más usadas), ley de Jakob (patrón conocido de apps), coherencia web/app, atajos (reserva rápida).</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>La IA detecta huecos de disponibilidad y ofrece teleconsultas inmediatas, lo que reduce los tiempos de espera.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--Pantalla 3: Adulto mayor acompañado-->
+    <section class="screen-section" id="pantalla3" data-index="3">
+        <div class="section-title">
+            <h2>Pantalla 3</h2>
+            <p>Segmento del público objetivo: <strong>Adulto mayor acompañado</strong></p>
+        </div>
+        <div class="screen-layout">
+            <div class="phone">
+                <div class="phone-screen">
+                    <div class="app-bar"><button class="back-btn" data-action="prev" aria-label="Volver a la pantalla anterior">←</button><div class="app-title"><h2>Mi doctor</h2><span>Modo asistido</span></div><div class="app-actions"><button class="icon-btn" data-action="fontup" aria-label="A+">A+</button><button class="icon-btn" data-action="speak" aria-label="Audio">Audio</button></div></div><article class="card"><div class="card-head"><h4>Dr. Paredes · Cardiología</h4></div><p>Su médico de siempre</p><p>Próximo horario: Mar 10:00 am</p></article><label class="toggle"><span>Permitir que Rosa (hija) me ayude</span><input type="checkbox" checked data-feature=""><span class="slider"></span></label><aside class="ai-card" aria-live="polite"><div class="ai-head"><span class="ai-tag">IA</span><h4>Lectura en voz alta</h4><small class="ai-sim">Simulación</small><button class="ai-close" aria-label="Cerrar asistente">✕</button></div><p class="ai-text" data-text="&quot;Su cita es el martes a las 10 de la mañana con el doctor Paredes.&quot;">&quot;Su cita es el martes a las 10 de la mañana con el doctor Paredes.&quot;</p><div class="btn-row"><button class="primary-btn small" data-action="speak">▶ Escuchar</button><button class="outline-btn small" data-action="speak">Repetir</button></div></aside><div class="btn-row"><button class="primary-btn" data-action="reserve">Confirmar cita</button></div><div class="btn-row"><button class="outline-btn" data-action="print">Imprimir comprobante</button></div>
+                </div>
+                
+                <nav class="bottom-nav" aria-label="Menú de la app"><button class="" data-action="info"><span class="dot"></span>Inicio</button><button class="" data-action="info"><span class="dot"></span>Reservar</button><button class="active" data-action="info"><span class="dot"></span>Mis citas</button><button class="" data-action="info"><span class="dot"></span>Perfil</button></nav>
+            </div>
+            <div class="notes">
+                <article class="note-card">
+                    <div class="icon-box">UX</div>
+                    <h3>Distribución y jerarquía</h3>
+                    <p>Pocas opciones y grandes: la tarjeta del médico de siempre arriba, el permiso para el acompañante, la lectura por voz y dos botones grandes abajo.</p>
+                </article>
+                <article class="note-card">
+                    <div class="icon-box">IHC</div>
+                    <h3>Principios aplicados</h3>
+                    <p>Uso equitativo (el adulto mayor decide y otorga el permiso), tamaño y espacio adecuados (botones grandes), tipografía legible de 18 a 20 px, diálogos con cierre (comprobante).</p>
+                </article>
+                <article class="note-card ia-note">
+                    <div class="icon-box">IA</div>
+                    <h3>Funcionalidad de IA (simulada)</h3>
+                    <p>Lectura de voz con IA que explica la cita con frases naturales; el usuario puede repetirla cuantas veces necesite.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!--Sección Paleta-->
+    <section class="section paleta" id="paleta">
+        <div class="section-title">
+            <h2>Paleta de colores 60-30-10</h2>
+            <p>Colores aplicados de forma consistente en las tres interfaces</p>
+        </div>
+        <div class="cards">
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#FFF8EE"></div>
+                <h3>60 % · Crema</h3>
+                <p>Fondo cálido y hogareño que acompaña la idea de cuidar a la familia; es más suave a la vista que el blanco puro.</p>
+            </article>
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#2F7BC4"></div>
+                <h3>30 % · Azul cielo</h3>
+                <p>Encabezado, perfiles y botones. Comunica tranquilidad y confianza para gestionar la salud de los seres queridos.</p>
+            </article>
+            <article class="swatch">
+                <div class="swatch-color" style="background-color:#FF8A73"></div>
+                <h3>10 % · Coral</h3>
+                <p>Avisos de la IA, pendientes y botón de acción rápida. Es cercano y amable, y destaca lo que requiere atención.</p>
+            </article>
+        </div>
+    </section>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+        <p>Copyright &copy; 2026 - Ricardo Palma Contigo · IHC y Tecnologías Móviles</p>
+    </footer>
+
+    <script src="js/index.js"></script>
+</body>
+</html>
